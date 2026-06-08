@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar - DrianFlower</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">DrianFlower</div>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">☰</label>
+      <div class="search-box">
+        <input type="text" placeholder="Cari produk..." />
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#flowers">Produk</a></li>
+        <li><a href="index.html#promo">Promo</a></li>
+        <li><a href="login.html" class="btn-login">Masuk</a></li>
+        <li><a href="register.html" class="btn-register">Daftar</a></li>
+      </ul>
+    </header>
+
+    <!-- Form Register -->
+    <section class="login-section">
+      <div class="login-form">
+        <h2>Buat Akun Baru</h2>
+        <form action="#" method="post">
+          <input type="text" name="nama" placeholder="Nama Lengkap" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input
+            type="tel"
+            name="hp"
+            placeholder="Nomor HP (contoh: 08123456789)"
+            required
+            pattern="[0-9]{10,13}"
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="Kata Sandi (min. 6 karakter)"
+            required
+            minlength="6"
+          />
+          <input
+            type="password"
+            name="confirm_password"
+            placeholder="Konfirmasi Kata Sandi"
+            required
+            minlength="6"
+          />
+          <button type="submit">Daftar Sekarang</button>
+        </form>
+        <p class="form-footer">
+          Sudah punya akun? <a href="login.html">Masuk di sini</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div>
+          <h3>Drian Flower</h3>
+          <p>Toko bunga segar untuk berbagai momen spesial Anda.</p>
+        </div>
+        <div>
+          <h3>Menu</h3>
+          <p><a href="index.html">Home</a></p>
+          <p><a href="index.html#flowers">Produk</a></p>
+          <p><a href="index.html#promo">Promo</a></p>
+        </div>
+        <div>
+          <h3>Kontak</h3>
+          <div class="kontak-icons">
+            <a href="https://wa.me/6285282611876" target="_blank">
+              <img
+                src="image/iconwanew.png"
+                alt="WhatsApp"
+                class="kontak-icon"
+              />
+            </a>
+            <a href="mailto:info@drianflower.com">
+              <img src="image/icongmlele.png" alt="Email" class="kontak-icon" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <p class="copyright">© 2026 Drian Flower. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
